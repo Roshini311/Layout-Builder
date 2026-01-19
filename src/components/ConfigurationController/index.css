@@ -1,0 +1,14 @@
+/* Write your CSS here */
+.configuration-controller {
+  background-color: #475569;
+  padding: 20px;
+  color: #ffffff;
+}
+
+.layout-heading {
+  font-size: 24px;
+}
+
+.checkbox-container {
+  margin-bottom: 12px;
+}

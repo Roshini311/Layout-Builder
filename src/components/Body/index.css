@@ -1,0 +1,18 @@
+/* Write your CSS here */
+.body-container {
+  display: flex;
+  margin: 20px 0;
+}
+
+.left-navbar,
+.right-navbar {
+  background-color: #f1f5f9;
+  padding: 20px;
+  width: 20%;
+}
+
+.content {
+  background-color: #cbd5e1;
+  padding: 20px;
+  width: 60%;
+}
